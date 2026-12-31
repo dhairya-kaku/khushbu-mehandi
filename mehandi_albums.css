@@ -1,0 +1,462 @@
+:root {
+  color-scheme: light;
+  --ivory: #FAF7F2;
+  --cream: #F3EDE2;
+  --gold: #C5A059;
+  --gold-dark: #8C6A2E;
+  --henna: #24130D;
+  --henna-light: #4A3228;
+  --henna-dark: #1B0E09;
+  --serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--henna);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font: inherit;
+}
+
+.site-header {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 80px;
+  border-bottom: 1px solid rgba(197, 160, 89, 0.22);
+  background: rgba(250, 247, 242, 0.9);
+  backdrop-filter: blur(14px);
+}
+
+.header-inner {
+  display: flex;
+  width: min(100% - 32px, 1400px);
+  height: 100%;
+  margin: 0 auto;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  place-items: center;
+  border: 1px solid rgba(197, 160, 89, 0.4);
+  border-radius: 16px;
+  background: var(--cream);
+}
+
+.brand-mark-icon {
+  width: 28px;
+  height: 28px;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand-name {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.brand-tagline {
+  margin-top: 4px;
+  color: var(--gold-dark);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.desktop-nav {
+  display: none;
+}
+
+.nav-link {
+  color: var(--henna-light);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 160ms ease, background-color 160ms ease;
+}
+
+.nav-link:hover,
+.nav-link-active {
+  color: var(--gold-dark);
+}
+
+.nav-book {
+  margin-left: 8px;
+  padding: 11px 20px;
+  border-radius: 999px;
+  background: var(--henna);
+  color: var(--ivory);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.nav-book:hover {
+  background: var(--gold-dark);
+  color: var(--ivory);
+}
+
+.page-main {
+  min-height: 100vh;
+  padding: 112px 0 80px;
+  background: var(--ivory);
+}
+
+.page-container {
+  width: min(100% - 32px, 1400px);
+  margin: 0 auto;
+}
+
+.page-intro,
+.album-intro {
+  max-width: 768px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.eyebrow {
+  display: block;
+  color: var(--gold-dark);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+}
+
+.page-title,
+.album-title {
+  margin: 12px 0 0;
+  color: var(--henna);
+  font-family: var(--serif);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.page-description,
+.album-description {
+  margin: 16px 0 0;
+  color: var(--henna-light);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.filter-list {
+  display: flex;
+  margin-top: 40px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  border: 1px solid rgba(197, 160, 89, 0.4);
+  border-radius: 999px;
+  background: var(--cream);
+  color: var(--henna);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--gold);
+  background: rgba(197, 160, 89, 0.16);
+}
+
+.filter-btn-active {
+  border-color: var(--gold);
+  background: var(--henna);
+  color: var(--ivory);
+}
+
+.filter-btn-active:hover {
+  background: var(--henna-light);
+  color: var(--ivory);
+}
+
+.gallery-grid {
+  display: grid;
+  margin-top: 48px;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.album-card {
+  overflow: hidden;
+  border: 1px solid rgba(197, 160, 89, 0.25);
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(36, 19, 13, 0.06);
+  cursor: pointer;
+  transition: box-shadow 220ms ease, transform 220ms ease;
+}
+
+.album-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(36, 19, 13, 0.13);
+}
+
+.album-img-wrap {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  background: var(--cream);
+}
+
+.album-img-wrap-tall {
+  aspect-ratio: 3 / 5;
+}
+
+.album-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.album-card:hover .album-image {
+  transform: scale(1.07);
+}
+
+.album-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(27, 14, 9, 0.45);
+  opacity: 0;
+  transition: opacity 300ms ease;
+}
+
+.album-card:hover .album-overlay,
+.album-card:focus-within .album-overlay {
+  opacity: 1;
+}
+
+.album-overlay-label {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(250, 247, 242, 0.94);
+  color: var(--henna);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.album-card-content {
+  padding: 16px 20px 20px;
+}
+
+.album-label {
+  color: var(--gold-dark);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.album-card-title {
+  margin: 4px 0 0;
+  color: var(--henna);
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.album-card-description {
+  margin: 6px 0 0;
+  color: var(--henna-light);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.album-view {
+  padding-top: 8px;
+}
+
+.album-intro {
+  margin-bottom: 48px;
+}
+
+.back-button {
+  display: inline-flex;
+  margin-bottom: 32px;
+  padding: 10px 20px;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(197, 160, 89, 0.4);
+  border-radius: 999px;
+  background: var(--cream);
+  color: var(--henna);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 160ms ease;
+}
+
+.back-button:hover {
+  background: rgba(197, 160, 89, 0.2);
+}
+
+.back-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+.site-footer {
+  padding: 56px 0 32px;
+  border-top: 1px solid rgba(197, 160, 89, 0.3);
+  background: var(--henna-dark);
+  color: var(--ivory);
+}
+
+.footer-inner {
+  display: flex;
+  width: min(100% - 48px, 1400px);
+  margin: 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: rgba(250, 247, 242, 0.6);
+  font-size: 12px;
+  text-align: center;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.whatsapp-button {
+  position: fixed;
+  z-index: 50;
+  right: 24px;
+  bottom: 24px;
+  display: flex;
+  width: 56px;
+  height: 56px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #25D366;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 180ms ease;
+}
+
+.whatsapp-button:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp-icon {
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+}
+
+@media (min-width: 640px) {
+  .page-container {
+    width: min(100% - 48px, 1400px);
+  }
+
+  .page-title,
+  .album-title {
+    font-size: 48px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    text-align: left;
+  }
+}
+
+@media (min-width: 768px) {
+  .header-inner {
+    width: min(100% - 48px, 1400px);
+  }
+
+  .desktop-nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .page-main {
+    padding-top: 128px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 420px) {
+  .page-title,
+  .album-title {
+    font-size: 34px;
+  }
+
+  .filter-list {
+    gap: 8px;
+  }
+
+  .filter-btn {
+    padding: 9px 14px;
+    font-size: 13px;
+  }
+
+  .album-card-content {
+    padding: 20px;
+  }
+}

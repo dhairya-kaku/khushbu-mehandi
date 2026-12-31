@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://khushbusanghvi.vercel.app/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://khushbusanghvi.vercel.app/mehandi_albums.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://khushbusanghvi.vercel.app/nail_studio_albums.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://khushbusanghvi.vercel.app/contact_booking.html</loc>
+    <priority>0.8</priority>
+  </url>
+</urlset>

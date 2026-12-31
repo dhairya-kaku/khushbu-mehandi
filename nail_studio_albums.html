@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nail Studio Albums | Khushbu Mehandi and Nails</title>
+  <meta name="description" content="Explore Bridal Nails, Gel Extensions, Custom Nail Art, and French tips by Khushbu Mehandi and Nails in Jamnagar, Gujarat." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FAF7F2'/%3E%3Cpath d='M32 10c-4 10-12 16-12 26 0 7 5.4 12 12 12s12-5 12-12c0-10-8-16-12-26z' fill='none' stroke='%23C5A059' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M32 18c-2.5 6-7 10-7 17 0 4 3 7 7 7s7-3 7-7c0-7-4.5-11-7-17z' fill='%233E2723'/%3E%3Ccircle cx='32' cy='35' r='2.5' fill='%23FAF7F2'/%3E%3C/svg%3E" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: #FAF7F2;
+      color: #24130D;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      background: rgba(250, 247, 242, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(197, 160, 89, 0.3);
+      z-index: 100;
+    }
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #24130D;
+    }
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: #F3EDE2;
+      border: 1px solid rgba(197, 160, 89, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .brand-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      display: block;
+      line-height: 1.1;
+    }
+    .brand-sub {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #8C6A2E;
+      font-weight: 600;
+    }
+    nav a {
+      text-decoration: none;
+      color: #4A3228;
+      font-size: 14px;
+      font-weight: 600;
+      margin-left: 24px;
+    }
+    nav a:hover, nav a.active { color: #8C6A2E; }
+    .btn-book {
+      background: #24130D;
+      color: #FAF7F2 !important;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+    .btn-book:hover { background: #8C6A2E; }
+
+    /* Main Content */
+    main {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 120px 24px 80px;
+    }
+    .page-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 40px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: #8C6A2E;
+      font-weight: 700;
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 42px;
+      margin: 10px 0 12px;
+      color: #24130D;
+    }
+    .page-header p { color: #4A3228; font-size: 15px; }
+
+    /* Category Jump Links */
+    .filter-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 50px;
+    }
+    .filter-nav a {
+      text-decoration: none;
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      background: #F3EDE2;
+      color: #24130D;
+      border: 1px solid rgba(197, 160, 89, 0.45);
+      transition: background 0.2s, color 0.2s;
+    }
+    .filter-nav a:hover {
+      background: #24130D;
+      color: #FAF7F2;
+    }
+
+    /* Separate Album Sections */
+    .album-section {
+      margin-bottom: 70px;
+      scroll-margin-top: 100px;
+    }
+    .album-section-header {
+      border-bottom: 1px solid rgba(197, 160, 89, 0.35);
+      padding-bottom: 14px;
+      margin-bottom: 28px;
+    }
+    .album-section-header h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 30px;
+      color: #24130D;
+      margin-top: 4px;
+    }
+    .album-section-header p {
+      font-size: 14px;
+      color: #4A3228;
+      margin-top: 4px;
+    }
+
+    /* Photo Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      background: #FFFFFF;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid rgba(197, 160, 89, 0.25);
+      box-shadow: 0 4px 14px rgba(36, 19, 13, 0.05);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(36, 19, 13, 0.1);
+    }
+    .card-img-link {
+      display: block;
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      overflow: hidden;
+      background: #F3EDE2;
+    }
+    .card-img-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+    .card:hover .card-img-link img {
+      transform: scale(1.05);
+    }
+    .card-body { flex: 1; padding: 16px 20px 20px; }
+    .card-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #8C6A2E;
+      font-weight: 700;
+    }
+    .card-body h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 21px;
+      margin: 6px 0 8px;
+      color: #24130D;
+    }
+    .card-body p { font-size: 14px; color: #4A3228; }
+
+    /* Mini Album Strip Inside Each Card */
+    .card-album-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #8C6A2E;
+      font-weight: 700;
+      margin: 16px 0 8px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(197, 160, 89, 0.25);
+    }
+    .card-album-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+    .card-album-grid a {
+      display: block;
+      height: 56px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #F3EDE2;
+      border: 1px solid rgba(197, 160, 89, 0.2);
+    }
+    .card-album-grid img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .card-album-grid a:hover img {
+      transform: scale(1.1);
+    }
+    /* Hide mini album thumbnail strip inside card footer (kept in HTML so clicking the card opens all photos) */
+    .card-album-label,
+    .card-album-grid {
+      display: none;
+    }
+    .back-btn {
+      display: inline-block;
+      margin-bottom: 24px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: #F3EDE2;
+      color: #24130D;
+      border: 1px solid rgba(197, 160, 89, 0.5);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .back-btn:hover {
+      background: #24130D;
+      color: #FAF7F2;
+    }
+    .album-page-photos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 28px;
+    }
+    .album-page-photos a {
+      display: block;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #F3EDE2;
+      border: 1px solid rgba(197, 160, 89, 0.25);
+      box-shadow: 0 4px 14px rgba(36, 19, 13, 0.06);
+    }
+    .album-page-photos img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+    .album-page-photos a:hover img {
+      transform: scale(1.04);
+    }
+    .card { cursor: pointer; }
+    .footer-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 13px;
+      color: rgba(250, 247, 242, 0.7);
+    }
+
+    /* Floating WhatsApp Button */
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: #25D366;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+      text-decoration: none;
+      z-index: 999;
+    }
+    @media (max-width: 960px) {
+      .grid, .album-page-photos { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      nav { display: none; }
+      h1 { font-size: 32px; }
+      .grid, .album-page-photos { grid-template-columns: 1fr; }
+      .album-section-header h2 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <div class="brand-logo">
+          <svg width="26" height="26" viewBox="0 0 64 64" fill="none">
+            <path d="M32 8C27 19 18 26 18 37C18 45.2843 24.268 51 32 51C39.732 51 46 45.2843 46 37C46 26 37 19 32 8Z" stroke="#C5A059" stroke-width="2.6"/>
+            <path d="M32 17C29 24 24 29 24 37C24 41.9706 27.5817 45 32 45C36.4183 45 40 41.9706 40 37C40 29 35 24 32 17Z" fill="#3E2723"/>
+            <circle cx="32" cy="36" r="2.8" fill="#FAF7F2"/>
+          </svg>
+        </div>
+        <div>
+          <span class="brand-name">Khushbu</span>
+          <span class="brand-sub">Mehandi &amp; Nails</span>
+        </div>
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="mehandi_albums.html">Mehandi</a>
+        <a href="nail_studio_albums.html" class="active">Nails</a>
+        <a href="contact_booking.html">Contact &amp; Booking</a>
+        <a href="contact_booking.html" class="btn-book">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <span class="eyebrow">Luxury Nail Studio &bull; Jamnagar</span>
+      <h1>Nail Studio Albums</h1>
+      <p>Click any album below to jump directly to it. Every photo uses simple HTML <code>href</code> and <code>src</code> links so you can edit them easily.</p>
+    </div>
+
+    <!-- Jump Links to Each Album Section -->
+    <div class="filter-nav">
+      <a href="#bridal-nails-album">Bridal Nails</a>
+      <a href="#gel-extensions-album">Gel Extensions</a>
+      <a href="#custom-art-album">Custom Art</a>
+      <a href="#french-classic-album">French &amp; Classic</a>
+    </div>
+
+    <!-- ==================== 1. BRIDAL NAILS & GEL ==================== -->
+    <section id="bridal-nails-album" class="album-section">
+      <div class="grid">
+        <article class="card">
+          <a class="card-img-link" href="images/nails/bridal/bridal-1.jpg" target="_blank">
+            <img src="images/nails/bridal/bridal-1.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=80';" alt="Champagne Bridal Almond" />
+          </a>
+          <div class="card-body">
+            <span class="card-label">Bridal Nails Album</span>
+            <h3>Champagne Bridal Almond</h3>
+            <p>Soft ivory base finished with micro champagne gold foil.</p>
+            <div class="card-album-label">More in this album</div>
+            <div class="card-album-grid">
+              <a href="images/nails/bridal/bridal-1.jpg" target="_blank"><img src="images/nails/bridal/bridal-1.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=400&q=80';" alt="Bridal Nail 1" /></a>
+              <a href="images/nails/bridal/bridal-2.jpg" target="_blank"><img src="images/nails/bridal/bridal-2.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=400&q=80';" alt="Bridal Nail 2" /></a>
+              <a href="images/nails/bridal/bridal-3.jpg" target="_blank"><img src="images/nails/bridal/bridal-3.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=400&q=80';" alt="Bridal Nail 3" /></a>
+              <a href="images/nails/bridal/bridal-4.jpg" target="_blank"><img src="images/nails/bridal/bridal-4.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=400&q=80';" alt="Bridal Nail 4" /></a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a class="card-img-link" href="images/nails/bridal/bridal-2.jpg" target="_blank">
+            <img src="images/nails/bridal/bridal-2.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=900&q=80';" alt="Pearl & Shimmer Bridal" />
+          </a>
+          <div class="card-body">
+            <span class="card-label">Bridal Nails Album</span>
+            <h3>Pearl &amp; Shimmer Bridal</h3>
+            <p>Glossy glazed-pearl extensions accented with bridal crystals.</p>
+            <div class="card-album-label">More in this album</div>
+            <div class="card-album-grid">
+              <a href="images/nails/bridal/bridal-2.jpg" target="_blank"><img src="images/nails/bridal/bridal-2.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=400&q=80';" alt="Pearl Nail 1" /></a>
+              <a href="images/nails/bridal/bridal-3.jpg" target="_blank"><img src="images/nails/bridal/bridal-3.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=400&q=80';" alt="Pearl Nail 2" /></a>
+              <a href="images/nails/bridal/bridal-4.jpg" target="_blank"><img src="images/nails/bridal/bridal-4.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=400&q=80';" alt="Pearl Nail 3" /></a>
+              <a href="images/nails/bridal/bridal-5.jpg" target="_blank"><img src="images/nails/bridal/bridal-5.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=400&q=80';" alt="Pearl Nail 4" /></a>
+            </div>
+          </div>
+        </article>
+        <article id="gel-extensions-album" class="card">
+          <a class="card-img-link" href="images/nails/gel/gel-1.jpg" target="_blank">
+            <img src="images/nails/gel/gel-1.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=900&q=80';" alt="Sculpted Nude Gel" />
+          </a>
+          <div class="card-body">
+            <span class="card-label">Gel Extensions Album</span>
+            <h3>Sculpted Nude Gel</h3>
+            <p>Ultra-natural warm cream builder gel extensions.</p>
+            <div class="card-album-label">More in this album</div>
+            <div class="card-album-grid">
+              <a href="images/nails/gel/gel-1.jpg" target="_blank"><img src="images/nails/gel/gel-1.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=400&q=80';" alt="Gel 1" /></a>
+              <a href="images/nails/gel/gel-2.jpg" target="_blank"><img src="images/nails/gel/gel-2.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=400&q=80';" alt="Gel 2" /></a>
+              <a href="images/nails/gel/gel-3.jpg" target="_blank"><img src="images/nails/gel/gel-3.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=400&q=80';" alt="Gel 3" /></a>
+              <a href="images/nails/gel/gel-4.jpg" target="_blank"><img src="images/nails/gel/gel-4.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=400&q=80';" alt="Gel 4" /></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 2. CUSTOM ART & FRENCH ==================== -->
+    <section id="custom-art-album" class="album-section">
+      <div class="grid">
+        <article class="card">
+          <a class="card-img-link" href="images/nails/custom-art/art-1.jpg" target="_blank">
+            <img src="images/nails/custom-art/art-1.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=900&q=80';" alt="Golden Swirl Custom Art" />
+          </a>
+          <div class="card-body">
+            <span class="card-label">Custom Nail Art</span>
+            <h3>Golden Swirl Custom Art</h3>
+            <p>Hand-painted organic gold swirls layered over soft blush.</p>
+            <div class="card-album-label">More in this album</div>
+            <div class="card-album-grid">
+              <a href="images/nails/custom-art/art-1.jpg" target="_blank"><img src="images/nails/custom-art/art-1.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=400&q=80';" alt="Art 1" /></a>
+              <a href="images/nails/custom-art/art-2.jpg" target="_blank"><img src="images/nails/custom-art/art-2.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=400&q=80';" alt="Art 2" /></a>
+              <a href="images/nails/custom-art/art-3.jpg" target="_blank"><img src="images/nails/custom-art/art-3.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=400&q=80';" alt="Art 3" /></a>
+              <a href="images/nails/custom-art/art-4.jpg" target="_blank"><img src="images/nails/custom-art/art-4.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=400&q=80';" alt="Art 4" /></a>
+            </div>
+          </div>
+        </article>
+        <article id="french-classic-album" class="card">
+          <a class="card-img-link" href="images/nails/french/french-1.jpg" target="_blank">
+            <img src="images/nails/french/french-1.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=900&q=80';" alt="Timeless Ivory French" />
+          </a>
+          <div class="card-body">
+            <span class="card-label">French &amp; Classic</span>
+            <h3>Timeless Ivory French</h3>
+            <p>Crisp micro-French tips designed for effortless elegance.</p>
+            <div class="card-album-label">More in this album</div>
+            <div class="card-album-grid">
+              <a href="images/nails/french/french-1.jpg" target="_blank"><img src="images/nails/french/french-1.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=400&q=80';" alt="French 1" /></a>
+              <a href="images/nails/french/french-2.jpg" target="_blank"><img src="images/nails/french/french-2.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=400&q=80';" alt="French 2" /></a>
+              <a href="images/nails/french/french-3.jpg" target="_blank"><img src="images/nails/french/french-3.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=400&q=80';" alt="French 3" /></a>
+              <a href="images/nails/french/french-4.jpg" target="_blank"><img src="images/nails/french/french-4.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=400&q=80';" alt="French 4" /></a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a class="card-img-link" href="images/nails/french/french-2.jpg" target="_blank">
+            <img src="images/nails/french/french-2.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=80';" alt="Rose Gold Chrome Tips" />
+          </a>
+          <div class="card-body">
+            <span class="card-label">French &amp; Classic</span>
+            <h3>Rose Gold Chrome Tips</h3>
+            <p>Modern twist on the classic French tip with metallic sheen.</p>
+            <div class="card-album-label">More in this album</div>
+            <div class="card-album-grid">
+              <a href="images/nails/french/french-2.jpg" target="_blank"><img src="images/nails/french/french-2.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=400&q=80';" alt="Chrome 1" /></a>
+              <a href="images/nails/french/french-3.jpg" target="_blank"><img src="images/nails/french/french-3.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=400&q=80';" alt="Chrome 2" /></a>
+              <a href="images/nails/french/french-4.jpg" target="_blank"><img src="images/nails/french/french-4.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=400&q=80';" alt="Chrome 3" /></a>
+              <a href="images/nails/french/french-5.jpg" target="_blank"><img src="images/nails/french/french-5.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=400&q=80';" alt="Chrome 4" /></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 2. CUSTOM ART & FRENCH ==================== -->
+    <section id="custom-art-album" class="album-section">
+      <div class="grid">
+        <article class="card">
+          <a class="card-img-link" href="images/nails/custom-art/art-1.jpg" target="_blank">
+            <img src="images/nails/custom-art/art-1.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=900&q=80';" alt="Golden Swirl Custom Art" />
+          </a>
+          <div class="card-body">
+            <span class="card-label">Custom Nail Art</span>
+            <h3>Golden Swirl Custom Art</h3>
+            <p>Hand-painted organic gold swirls layered over soft blush.</p>
+          </div>
+        </article>
+        <article id="french-classic-album" class="card">
+          <a class="card-img-link" href="images/nails/french/french-1.jpg" target="_blank">
+            <img src="images/nails/french/french-1.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=900&q=80';" alt="Timeless Ivory French" />
+          </a>
+          <div class="card-body">
+            <span class="card-label">French &amp; Classic</span>
+            <h3>Timeless Ivory French</h3>
+            <p>Crisp micro-French tips designed for effortless elegance.</p>
+          </div>
+        </article>
+        <article class="card">
+          <a class="card-img-link" href="images/nails/french/french-2.jpg" target="_blank">
+            <img src="images/nails/french/french-2.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=80';" alt="Rose Gold Chrome Tips" />
+          </a>
+          <div class="card-body">
+            <span class="card-label">French &amp; Classic</span>
+            <h3>Rose Gold Chrome Tips</h3>
+            <p>Modern twist on the classic French tip with metallic sheen.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; 2026 Khushbu Mehandi and Nails. All rights reserved.</p>
+      <p>Crafted with elegance in Jamnagar, Gujarat.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="whatsapp-btn" href="https://wa.me/919875118229?text=Hello%20Khushbu%20Mehandi%20and%20Nails%2C%20I%20would%20like%20to%20inquire%20about%20Nail%20booking." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.12c-.24.68-1.42 1.31-1.95 1.39-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.58.82 2 .89 2.14.07.14.12.31.02.51-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.29 2.33 1.44.29.14.46.12.63-.07.17-.2.72-.84.91-1.13.2-.29.39-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+  </a>
+
+  <script>
+    // Create the full-page album view container right inside <main>
+    const mainEl = document.querySelector('main');
+    const albumPage = document.createElement('div');
+    albumPage.id = 'album-page-view';
+    albumPage.innerHTML = `
+      <button type="button" class="back-btn" id="back-to-albums-btn">&larr; Back to Albums</button>
+      <div class="page-header" style="margin-bottom: 10px;">
+        <span class="eyebrow" id="ap-label"></span>
+        <h1 id="ap-title"></h1>
+        <p id="ap-desc"></p>
+      </div>
+      <div class="album-page-photos" id="ap-photos"></div>
+    `;
+    mainEl.appendChild(albumPage);
+
+    const sections = document.querySelectorAll('.album-section, .filter-nav, main > .page-header');
+
+    document.querySelectorAll('.card').forEach(card => {
+      card.addEventListener('click', (e) => {
+        e.preventDefault();
+        const label = card.querySelector('.card-label')?.textContent || '';
+        const title = card.querySelector('h3')?.textContent || '';
+        const desc = card.querySelector('.card-body > p')?.textContent || '';
+
+        // Collect the main image and all mini-album images inside this card
+        const links = Array.from(card.querySelectorAll('.card-album-grid a'));
+        const mainLink = card.querySelector('.card-img-link');
+        const allLinks = links.length ? links : (mainLink ? [mainLink] : []);
+
+        document.getElementById('ap-label').textContent = label;
+        document.getElementById('ap-title').textContent = title;
+        document.getElementById('ap-desc').textContent = desc;
+        document.getElementById('ap-photos').innerHTML = allLinks.map(a => {
+          const img = a.querySelector('img');
+          const href = a.getAttribute('href') || '';
+          const src = img ? (img.currentSrc || img.getAttribute('src')) : href;
+          const alt = img ? img.getAttribute('alt') : title;
+          return `<a href="${href}" target="_blank" rel="noopener noreferrer"><img src="${src}" alt="${alt}" /></a>`;
+        }).join('');
+
+        sections.forEach(el => el.style.display = 'none');
+        albumPage.style.display = 'block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+
+    document.getElementById('back-to-albums-btn').addEventListener('click', () => {
+      albumPage.style.display = 'none';
+      sections.forEach(el => el.style.display = '');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

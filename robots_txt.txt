@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khushbusanghvi.vercel.app/sitemap.xml
